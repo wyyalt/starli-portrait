@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Starli portrait panel",
+    "description": "Adds a Starli portrait form to the sidebar. Submits scene, mood, and framing to the starli skill, which shows the prompt for confirmation before local Codex CLI generation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

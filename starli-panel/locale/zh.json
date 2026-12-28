@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "星璃写真面板",
+    "description": "在左侧导航提供星璃写真表单，提交主题、情绪与景别，由 starli skill 展示提示词并确认后调用本地 Codex CLI 生成。",
+    "detail": "docs/DETAIL.md"
+  }
+}
